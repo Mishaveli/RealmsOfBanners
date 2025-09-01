@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9a49370b5e0bab143b6efbd05a6e9a89, type: 3}
   m_Name: bld_barracks
   m_EditorClassIdentifier: 
-  id: 
-  displayName: 
-  portrait: {fileID: 0}
+  id: baracks
+  displayName: Baracke
+  portrait: {fileID: -7017554425758274389, guid: c10bd1318a92cbe49918d48f0c80cbc2, type: 3}
   goldCost: 100
-  description: 
+  description: Kleine Baracken
   requiredBuilding: {fileID: 0}

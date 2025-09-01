@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9a49370b5e0bab143b6efbd05a6e9a89, type: 3}
   m_Name: bld_Market
   m_EditorClassIdentifier: 
-  id: 
-  displayName: 
-  portrait: {fileID: 0}
+  id: market
+  displayName: Marktplatz
+  portrait: {fileID: 6045874177182634929, guid: ae381ea97d18d9c4ca446fc889c4934b, type: 3}
   goldCost: 100
-  description: 
+  description: Ein kleiner Markt
   requiredBuilding: {fileID: 0}

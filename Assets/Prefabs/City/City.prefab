@@ -251,7 +251,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 1.3812827, y: -0.81274956, z: 0}
-  m_LocalScale: {x: 0.03, y: 0.03, z: 0.01}
+  m_LocalScale: {x: 0.02, y: 0.02, z: 0.01}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 6708488406858854757}
@@ -316,6 +316,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 32f93065814222a44aea76ea94de9441, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  ownerPlayerId: 1
+  owner: {fileID: 0}
+  baseIncome: 20
+  wallBonus: 2
+  garrison: []
   cityName: Neue Stadt
   population: 0
   nameLabel: {fileID: 2235560541125408554}
@@ -330,6 +335,12 @@ MonoBehaviour:
   villageSprite: {fileID: 0}
   metropolisSprite: {fileID: 0}
   clickFocusLerp: 12
+  ignoreClickWhenPointerOverUI: 1
+  useRaycastClick: 1
+  clickMask:
+    serializedVersion: 2
+    m_Bits: 0
+  cityUI: {fileID: 0}
 --- !u!1 &5929293369707742213
 GameObject:
   m_ObjectHideFlags: 0

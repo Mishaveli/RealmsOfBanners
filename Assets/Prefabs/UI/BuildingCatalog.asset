@@ -12,4 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 882842330bb11cf4f91258f3e6b8bd2a, type: 3}
   m_Name: BuildingCatalog
   m_EditorClassIdentifier: 
-  buildings: []
+  buildings:
+  - {fileID: 11400000, guid: a2db54a9a0efd484590617aab02292ad, type: 2}
+  - {fileID: 11400000, guid: 35480e7338f584140b626a39ae7d33af, type: 2}
